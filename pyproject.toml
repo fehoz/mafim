@@ -1,0 +1,4 @@
+[project]
+name = "mafim"
+version = "0.1.0"
+description = "mafim: compact http utility for keepalive probe (python)"
